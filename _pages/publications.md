@@ -14,7 +14,7 @@ show_title: false
 
 ## 论文成果
 
-详细论文信息见[谷歌学术](https://scholar.google.com.hk/citations?hl=zh-CN&user=kWSjCHQAAAAJ)。
+详细论文信息见[谷歌学术](https://scholar.google.com.hk/citations?hl=zh-CN&user=kWSjCHQAAAAJ&view_op=list_works&sortby=pubdate)。
 
 部分论文：
 
